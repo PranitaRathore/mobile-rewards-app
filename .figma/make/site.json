@@ -1,0 +1,10 @@
+{
+  "description": "This mobile rewards app allows users to earn coins through task completion, facilitating cash-outs while tracking progress seamlessly and rewarding engagement.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
